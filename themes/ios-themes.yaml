@@ -40,7 +40,7 @@ ios-light-mode-blue-red-alternative:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: "#333333"
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -156,7 +156,7 @@ ios-light-mode-blue-red:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: rgba(255, 214, 10, 1)
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -272,7 +272,7 @@ ios-dark-mode-blue-red-alternative:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: "#FFF"
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -388,7 +388,7 @@ ios-dark-mode-blue-red:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: rgba(255, 214, 10, 1)
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -504,7 +504,7 @@ ios-light-mode-dark-blue-alternative:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: "#333333"
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -620,7 +620,7 @@ ios-light-mode-dark-blue:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: rgba(255, 214, 10, 1)
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -736,7 +736,7 @@ ios-dark-mode-dark-blue-alternative:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: "#FFF"
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -852,7 +852,7 @@ ios-dark-mode-dark-blue:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: rgba(255, 214, 10, 1)
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -968,7 +968,7 @@ ios-light-mode-dark-green-alternative:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: "#333333"
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -1084,7 +1084,7 @@ ios-light-mode-dark-green:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: rgba(255, 214, 10, 1)
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -1200,7 +1200,7 @@ ios-dark-mode-dark-green-alternative:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: "#FFF"
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -1316,7 +1316,7 @@ ios-dark-mode-dark-green:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: rgba(255, 214, 10, 1)
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -1432,7 +1432,7 @@ ios-light-mode-light-blue-alternative:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: "#333333"
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -1548,7 +1548,7 @@ ios-light-mode-light-blue:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: rgba(255, 214, 10, 1)
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -1664,7 +1664,7 @@ ios-dark-mode-light-blue-alternative:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: "#FFF"
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -1780,7 +1780,7 @@ ios-dark-mode-light-blue:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: rgba(255, 214, 10, 1)
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -1896,7 +1896,7 @@ ios-light-mode-light-green-alternative:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: "#333333"
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -2012,7 +2012,7 @@ ios-light-mode-light-green:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: rgba(255, 214, 10, 1)
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -2128,7 +2128,7 @@ ios-dark-mode-light-green-alternative:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: "#FFF"
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -2244,7 +2244,7 @@ ios-dark-mode-light-green:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: rgba(255, 214, 10, 1)
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -2360,7 +2360,7 @@ ios-light-mode-orange-alternative:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: "#333333"
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -2476,7 +2476,7 @@ ios-light-mode-orange:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: rgba(255, 214, 10, 1)
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -2592,7 +2592,7 @@ ios-dark-mode-orange-alternative:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: "#FFF"
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -2708,7 +2708,7 @@ ios-dark-mode-orange:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: rgba(255, 214, 10, 1)
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -2824,7 +2824,7 @@ ios-light-mode-red-alternative:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: "#333333"
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -2940,7 +2940,7 @@ ios-light-mode-red:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: rgba(255, 214, 10, 1)
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -3056,7 +3056,7 @@ ios-dark-mode-red-alternative:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: "#FFF"
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
@@ -3172,7 +3172,7 @@ ios-dark-mode-red:
   paper-slider-container-color: rgba(255, 255, 255, 0.5)
   paper-slider-font-color: "#000"
   ha-slider-background: none !important
-  state-cover-active-color: rgba(255, 214, 10, 1)
+  state-cover-active-color: var(--state-active-color)
   # Labels
   label-badge-background-color: "#23232E"
   label-badge-text-color: "#F1F1F1"
